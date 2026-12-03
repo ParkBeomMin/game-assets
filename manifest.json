@@ -2210,6 +2210,360 @@
       "used_in": [
         "https://parkbeommin.github.io/block-lab/"
       ]
+    },
+    {
+      "id": "swingloom-pip",
+      "name": {
+        "ko": "스윙룸 핍",
+        "en": "Swingloom Pip"
+      },
+      "kind": "character",
+      "tags": [
+        "lantern",
+        "player",
+        "hook"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "swingloom"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/swingloom/pip.webp",
+          "bytes": 197716,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/characters/swingloom-pip.png",
+          "bytes": 1085809,
+          "format": "png",
+          "width": 1054,
+          "height": 1254,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/characters/swingloom-pip.webp",
+          "bytes": 171124,
+          "format": "webp",
+          "width": 1054,
+          "height": 1254,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/characters/swingloom-pip.meta.json",
+          "bytes": 191,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "hook": {
+          "cx": 0.4930724796720087,
+          "cy": 0.06946990513889689
+        },
+        "body": {
+          "cx": 0.5002275755471212,
+          "cy": 0.4722856012561256
+        },
+        "width": 1054,
+        "height": 1254
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/swingloom/"
+      ]
+    },
+    {
+      "id": "swingloom-pin",
+      "name": {
+        "ko": "스윙룸 핀",
+        "en": "Swingloom pin"
+      },
+      "kind": "piece",
+      "tags": [
+        "ring",
+        "anchor"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "swingloom"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/swingloom/pin.webp",
+          "bytes": 87428,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/swingloom-pin.png",
+          "bytes": 408697,
+          "format": "png",
+          "width": 725,
+          "height": 919,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/swingloom-pin.webp",
+          "bytes": 101010,
+          "format": "webp",
+          "width": 725,
+          "height": 919,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/pieces/swingloom-pin.meta.json",
+          "bytes": 189,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "hole": {
+          "cx": 0.4976748038008498,
+          "cy": 0.6221748622345886
+        },
+        "loop": {
+          "cx": 0.5019659589401649,
+          "cy": 0.10924559431517394
+        },
+        "width": 725,
+        "height": 919
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/swingloom/"
+      ]
+    },
+    {
+      "id": "swingloom-goal",
+      "name": {
+        "ko": "스윙룸 골 아치",
+        "en": "Swingloom goal arch"
+      },
+      "kind": "piece",
+      "tags": [
+        "arch",
+        "goal"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "swingloom"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/swingloom/goal.webp",
+          "bytes": 97056,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/swingloom-goal.png",
+          "bytes": 522725,
+          "format": "png",
+          "width": 1060,
+          "height": 1124,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/swingloom-goal.webp",
+          "bytes": 108484,
+          "format": "webp",
+          "width": 1060,
+          "height": 1124,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/pieces/swingloom-goal.meta.json",
+          "bytes": 115,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "width": 1060,
+        "height": 1124,
+        "apex": {
+          "cx": 0.5044722958482046,
+          "cy": 0.08005378629558031
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/swingloom/"
+      ]
+    },
+    {
+      "id": "swingloom-spark",
+      "name": {
+        "ko": "스윙룸 스파크",
+        "en": "Swingloom spark"
+      },
+      "kind": "effect",
+      "tags": [
+        "star",
+        "collectible"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "swingloom"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/swingloom/spark.webp",
+          "bytes": 91688,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/swingloom-spark.png",
+          "bytes": 406182,
+          "format": "png",
+          "width": 1040,
+          "height": 1054,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/swingloom-spark.webp",
+          "bytes": 79858,
+          "format": "webp",
+          "width": 1040,
+          "height": 1054,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/effects/swingloom-spark.meta.json",
+          "bytes": 95,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "cx": 0.4998072408249968,
+        "cy": 0.49772980002795236,
+        "width": 1040,
+        "height": 1054
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/swingloom/"
+      ]
+    },
+    {
+      "id": "swingloom-background",
+      "name": {
+        "ko": "스윙룸 배경",
+        "en": "Swingloom background"
+      },
+      "kind": "background",
+      "tags": [
+        "harbor",
+        "dusk",
+        "16:9"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "swingloom"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/swingloom/background.webp",
+          "bytes": 271438,
+          "format": "webp",
+          "width": 2048,
+          "height": 1152,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/backgrounds/swingloom-background.png",
+          "bytes": 1015605,
+          "format": "png",
+          "width": 1721,
+          "height": 1105,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/backgrounds/swingloom-background.webp",
+          "bytes": 136058,
+          "format": "webp",
+          "width": 1721,
+          "height": 1105,
+          "transparent": false
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/swingloom/"
+      ]
+    },
+    {
+      "id": "swingloom-icon",
+      "name": {
+        "ko": "스윙룸 아이콘",
+        "en": "Swingloom icon"
+      },
+      "kind": "icon",
+      "tags": [
+        "app",
+        "lantern"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "swingloom"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/swingloom/icon.webp",
+          "bytes": 163892,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/icons/swingloom-icon.png",
+          "bytes": 950970,
+          "format": "png",
+          "width": 1375,
+          "height": 1376,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/icons/swingloom-icon.webp",
+          "bytes": 124784,
+          "format": "webp",
+          "width": 1375,
+          "height": 1376,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/swingloom/"
+      ]
     }
   ],
   "notes": {

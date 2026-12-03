@@ -1205,6 +1205,1011 @@
       "used_in": [
         "https://parkbeommin.github.io/threadrow/"
       ]
+    },
+    {
+      "id": "trayora-board",
+      "name": {
+        "ko": "트레이오라 보드",
+        "en": "Trayora board"
+      },
+      "kind": "board",
+      "tags": [
+        "trayora",
+        "board",
+        "grid",
+        "8x8"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: Perfectly straight top-down orthographic view of an empty square puzzle board, exactly 8 rows by 8 columns of identical empty square cells, even gutters, no blocks or pieces anywhere, no numbers or letters. Dark polished navy-wood or felt table around a slightly lighter empty-cell grid. Board centered, filling most of the frame, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/trayora/board.webp",
+          "bytes": 274820,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/boards/trayora-board.png",
+          "bytes": 1680570,
+          "format": "png",
+          "width": 1397,
+          "height": 1390,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/boards/trayora-board.webp",
+          "bytes": 248246,
+          "format": "webp",
+          "width": 1397,
+          "height": 1390,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/boards/trayora-board.meta.json",
+          "bytes": 8394,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "width": 1397,
+        "height": 1390,
+        "aspect": 1.0050359712230217,
+        "rows": 8,
+        "cols": 8,
+        "pitchX": 0.11090870762679061,
+        "pitchY": 0.10953236397180974,
+        "origin": {
+          "cx": 0.1125971685494909,
+          "cy": 0.11458298690409383
+        },
+        "cells": [
+          {
+            "id": "r0c0",
+            "r": 0,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r0c1",
+            "r": 0,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r0c2",
+            "r": 0,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r0c3",
+            "r": 0,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r0c4",
+            "r": 0,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r0c5",
+            "r": 0,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r0c6",
+            "r": 0,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r0c7",
+            "r": 0,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.11458298690409383
+          },
+          {
+            "id": "r1c0",
+            "r": 1,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r1c1",
+            "r": 1,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r1c2",
+            "r": 1,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r1c3",
+            "r": 1,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r1c4",
+            "r": 1,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r1c5",
+            "r": 1,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r1c6",
+            "r": 1,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r1c7",
+            "r": 1,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.2229720617800145
+          },
+          {
+            "id": "r2c0",
+            "r": 2,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r2c1",
+            "r": 2,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r2c2",
+            "r": 2,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r2c3",
+            "r": 2,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r2c4",
+            "r": 2,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r2c5",
+            "r": 2,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r2c6",
+            "r": 2,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r2c7",
+            "r": 2,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.3303751382158432
+          },
+          {
+            "id": "r3c0",
+            "r": 3,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r3c1",
+            "r": 3,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r3c2",
+            "r": 3,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r3c3",
+            "r": 3,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r3c4",
+            "r": 3,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r3c5",
+            "r": 3,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r3c6",
+            "r": 3,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r3c7",
+            "r": 3,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.4389458874422935
+          },
+          {
+            "id": "r4c0",
+            "r": 4,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r4c1",
+            "r": 4,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r4c2",
+            "r": 4,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r4c3",
+            "r": 4,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r4c4",
+            "r": 4,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r4c5",
+            "r": 4,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r4c6",
+            "r": 4,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r4c7",
+            "r": 4,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.550000480701577
+          },
+          {
+            "id": "r5c0",
+            "r": 5,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r5c1",
+            "r": 5,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r5c2",
+            "r": 5,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r5c3",
+            "r": 5,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r5c4",
+            "r": 5,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r5c5",
+            "r": 5,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r5c6",
+            "r": 5,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r5c7",
+            "r": 5,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.6591361231636691
+          },
+          {
+            "id": "r6c0",
+            "r": 6,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r6c1",
+            "r": 6,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r6c2",
+            "r": 6,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r6c3",
+            "r": 6,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r6c4",
+            "r": 6,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r6c5",
+            "r": 6,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r6c6",
+            "r": 6,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r6c7",
+            "r": 6,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.7688772902740426
+          },
+          {
+            "id": "r7c0",
+            "r": 7,
+            "c": 0,
+            "cx": 0.1125971685494909,
+            "cy": 0.881309534706762
+          },
+          {
+            "id": "r7c1",
+            "r": 7,
+            "c": 1,
+            "cx": 0.2235721519877717,
+            "cy": 0.881309534706762
+          },
+          {
+            "id": "r7c2",
+            "r": 7,
+            "c": 2,
+            "cx": 0.3344966757887894,
+            "cy": 0.881309534706762
+          },
+          {
+            "id": "r7c3",
+            "r": 7,
+            "c": 3,
+            "cx": 0.4452834388199915,
+            "cy": 0.881309534706762
+          },
+          {
+            "id": "r7c4",
+            "r": 7,
+            "c": 4,
+            "cx": 0.5564683640263637,
+            "cy": 0.881309534706762
+          },
+          {
+            "id": "r7c5",
+            "r": 7,
+            "c": 5,
+            "cx": 0.6670076587735815,
+            "cy": 0.881309534706762
+          },
+          {
+            "id": "r7c6",
+            "r": 7,
+            "c": 6,
+            "cx": 0.7778924129887267,
+            "cy": 0.881309534706762
+          },
+          {
+            "id": "r7c7",
+            "r": 7,
+            "c": 7,
+            "cx": 0.8889581219370252,
+            "cy": 0.881309534706762
+          }
+        ],
+        "note": "cx, cy are 0-1 on the cropped master. r0c0 is the top-left cell.",
+        "cropFromRaw": {
+          "x0": 103,
+          "y0": 110,
+          "x1": 1500,
+          "y1": 1500,
+          "rawWidth": 1600,
+          "rawHeight": 1600
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-blocks",
+      "name": {
+        "ko": "트레이오라 블록 시트",
+        "en": "Trayora block sheet"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "blocks",
+        "sheet"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/trayora/blocks.webp",
+          "bytes": 80714,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-block-red",
+      "name": {
+        "ko": "트레이오라 블록 (red)",
+        "en": "Trayora block (red)"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "block",
+        "red"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/trayora-block-red.png",
+          "bytes": 42877,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-block-red.webp",
+          "bytes": 12604,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-block-gold",
+      "name": {
+        "ko": "트레이오라 블록 (gold)",
+        "en": "Trayora block (gold)"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "block",
+        "gold"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/trayora-block-gold.png",
+          "bytes": 42072,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-block-gold.webp",
+          "bytes": 13654,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-block-green",
+      "name": {
+        "ko": "트레이오라 블록 (green)",
+        "en": "Trayora block (green)"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "block",
+        "green"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/trayora-block-green.png",
+          "bytes": 40506,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-block-green.webp",
+          "bytes": 12722,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-block-sky",
+      "name": {
+        "ko": "트레이오라 블록 (sky)",
+        "en": "Trayora block (sky)"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "block",
+        "sky"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/trayora-block-sky.png",
+          "bytes": 40222,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-block-sky.webp",
+          "bytes": 12024,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-block-violet",
+      "name": {
+        "ko": "트레이오라 블록 (violet)",
+        "en": "Trayora block (violet)"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "block",
+        "violet"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/trayora-block-violet.png",
+          "bytes": 43300,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-block-violet.webp",
+          "bytes": 12506,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-block-magenta",
+      "name": {
+        "ko": "트레이오라 블록 (magenta)",
+        "en": "Trayora block (magenta)"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "block",
+        "magenta"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/trayora-block-magenta.png",
+          "bytes": 44610,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-block-magenta.webp",
+          "bytes": 13918,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-block-cyan",
+      "name": {
+        "ko": "트레이오라 블록 (cyan)",
+        "en": "Trayora block (cyan)"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "block",
+        "cyan"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 7 separate glossy cube-like square puzzle blocks, well spaced, one of each colour, on a plain white background. Top-down, same size, slightly rounded edges, no symbols. Colours, left to right: bright red, gold yellow, leaf green, sky blue, violet, magenta, cyan. Each block is a single solid colour with soft 3D shading only. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/trayora-block-cyan.png",
+          "bytes": 43520,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-block-cyan.webp",
+          "bytes": 13716,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-cell",
+      "name": {
+        "ko": "트레이오라 칸",
+        "en": "Trayora cell"
+      },
+      "kind": "piece",
+      "tags": [
+        "trayora",
+        "cell"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A single empty square board cell, top-down, slightly recessed, dark slate-navy, soft inner shadow, no grooves that look like a plus sign or letter. One tile only, centered on a plain white background, generous margin, so it can be cut out and repeated. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/trayora/cell.webp",
+          "bytes": 84732,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/trayora-cell.png",
+          "bytes": 147966,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/trayora-cell.webp",
+          "bytes": 21502,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-background",
+      "name": {
+        "ko": "트레이오라 배경",
+        "en": "Trayora background"
+      },
+      "kind": "background",
+      "tags": [
+        "trayora",
+        "night",
+        "lanterns"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A soft portrait 9:16 casual-game background in deep navy and dusk purple, subtle harbor lantern bokeh and faint wood grain at the edges, the centre kept plain and darker so a puzzle board can sit on it. No furniture, no characters, no typography. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/trayora/background.webp",
+          "bytes": 167400,
+          "format": "webp",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/backgrounds/trayora-background.png",
+          "bytes": 1011624,
+          "format": "png",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/backgrounds/trayora-background.webp",
+          "bytes": 141800,
+          "format": "webp",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
+    },
+    {
+      "id": "trayora-icon",
+      "name": {
+        "ko": "트레이오라 아이콘",
+        "en": "Trayora icon"
+      },
+      "kind": "icon",
+      "tags": [
+        "trayora",
+        "icon",
+        "app"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A cute rounded-square game app icon: a small 8×8 puzzle board with a few colorful blocks in a corner, deep navy tray, no text. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "trayora"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/trayora/icon.webp",
+          "bytes": 146134,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/icons/trayora-icon.png",
+          "bytes": 805739,
+          "format": "png",
+          "width": 1536,
+          "height": 1537,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/icons/trayora-icon.webp",
+          "bytes": 111176,
+          "format": "webp",
+          "width": 1536,
+          "height": 1537,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/block-lab/"
+      ]
     }
   ],
   "notes": {

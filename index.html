@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>에셋 모음 — 한판공방</title>
+  <meta name="description" content="한판공방 브라우저 게임에 쓰는 그림 에셋을 모아 두는 라이브러리입니다.">
+  <link rel="canonical" href="https://parkbeommin.github.io/game-assets/">
+  <meta name="theme-color" content="#f3eee4">
+  <meta name="author" content="한판공방 Hanpan Gongbang">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="에셋 모음 · 한판공방">
+  <meta property="og:url" content="https://parkbeommin.github.io/game-assets/">
+  <meta property="og:title" content="에셋 모음 — 한판공방">
+  <meta property="og:description" content="한판공방 브라우저 게임에 쓰는 그림 에셋을 모아 두는 라이브러리입니다.">
+  <meta property="og:image" content="https://parkbeommin.github.io/game-assets/assets/icons/handhoard-icon.webp">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <style>
+    :root {
+      --paper: #f3eee4;
+      --paper2: #ebe4d6;
+      --card: #fffdf8;
+      --ink: #1d1b17;
+      --ink2: #4a463e;
+      --mute: #8a8376;
+      --line: #e2d9c8;
+      --coral: #ff5b3a;
+      --butter: #ffd84d;
+      --teal: #1f8f86;
+      --teal-soft: #c6ebe6;
+      --r: 22px;
+      --mono: ui-monospace, "IBM Plex Mono", Menlo, monospace;
+      --check-a: #ece6db;
+      --check-b: #ddd4c5;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+      background-image: radial-gradient(#d9cfbd 1px, transparent 1.2px);
+      background-size: 22px 22px;
+    }
+    a { color: inherit; }
+    button, input { font: inherit; color: inherit; }
+    .wrap { width: min(100% - 32px, 1180px); margin-inline: auto; }
+
+    .top {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(243, 238, 228, .92);
+      backdrop-filter: saturate(1.4) blur(10px);
+      -webkit-backdrop-filter: saturate(1.4) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .top-in { width: min(100% - 32px, 1180px); margin: 0 auto; height: 62px; display: flex; align-items: center; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand img { width: 34px; height: 34px; border-radius: 8px; background: var(--teal-soft); }
+    .brand-txt { display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-txt b { font-size: 17px; font-weight: 850; letter-spacing: -0.03em; }
+    .brand-txt small { font-family: var(--mono); font-size: 10.5px; color: var(--mute); margin-top: 3px; }
+    .top-nav { margin-left: auto; display: flex; gap: 8px; }
+    .top-nav a {
+      display: inline-flex; align-items: center;
+      padding: 8px 13px; border-radius: 999px; font-weight: 650; font-size: 14px; color: var(--ink2);
+      text-decoration: none;
+    }
+    .top-nav a:hover { background: var(--card); color: var(--ink); }
+
+    .intro { padding: 28px 0 8px; }
+    .eyebrow { margin: 0 0 10px; font-family: var(--mono); font-size: 11.5px; font-weight: 700; letter-spacing: .12em; color: var(--coral); }
+    .eyebrow::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; background: var(--coral); margin-right: 8px; vertical-align: 1px; transform: rotate(45deg); }
+    .intro h1 { margin: 0; font-size: clamp(28px, 5vw, 44px); line-height: 1.12; font-weight: 900; letter-spacing: -0.045em; }
+    .intro h1 em { font-style: normal; background: linear-gradient(transparent 62%, var(--butter) 62%, var(--butter) 92%, transparent 92%); }
+    .lede { margin: 12px 0 0; color: var(--ink2); font-size: 15.5px; max-width: 640px; }
+
+    .filters {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      padding: 18px 0 8px;
+    }
+    .search {
+      flex: 1 1 220px; min-width: 0;
+      display: flex; align-items: center; gap: 8px;
+      background: var(--card); border: 1.5px solid var(--line); border-radius: 999px;
+      padding: 8px 14px;
+    }
+    .search input {
+      border: 0; background: none; outline: none; width: 100%; font-size: 15px;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      border: 1.5px solid var(--line); background: var(--card); color: var(--ink2);
+      border-radius: 999px; padding: 6px 12px; font-weight: 650; font-size: 13px; cursor: pointer;
+    }
+    .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .count { margin-left: auto; color: var(--mute); font-family: var(--mono); font-size: 12px; font-weight: 600; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 16px;
+      padding: 12px 0 48px;
+    }
+    .card {
+      display: flex; flex-direction: column;
+      background: var(--card);
+      border: 1.5px solid var(--line);
+      border-radius: var(--r);
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      box-shadow: 0 1px 0 rgba(0,0,0,.02);
+      transition: transform .12s, box-shadow .12s;
+    }
+    .card:hover, .card:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(29, 27, 23, .08);
+      outline: none;
+    }
+    .thumb {
+      aspect-ratio: 1;
+      background-color: var(--check-a);
+      background-image:
+        linear-gradient(45deg, var(--check-b) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--check-b) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--check-b) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--check-b) 75%);
+      background-size: 22px 22px;
+      background-position: 0 0, 0 11px, 11px -11px, -11px 0;
+      display: flex; align-items: center; justify-content: center;
+      padding: 16px;
+    }
+    .thumb.bg-fill { padding: 0; }
+    .thumb img {
+      max-width: 100%; max-height: 100%; object-fit: contain;
+      display: block;
+    }
+    .thumb.bg-fill img { width: 100%; height: 100%; object-fit: cover; }
+    .body { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+    .kind {
+      font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: .06em;
+      color: var(--teal); text-transform: uppercase;
+    }
+    .body h2 { margin: 0; font-size: 16.5px; font-weight: 800; letter-spacing: -0.03em; }
+    .en { color: var(--mute); font-size: 12.5px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+    .tag {
+      background: var(--paper2); color: var(--ink2); border-radius: 999px;
+      padding: 2px 8px; font-size: 11.5px; font-weight: 600;
+    }
+    .empty {
+      grid-column: 1 / -1; text-align: center; color: var(--mute); padding: 48px 12px;
+    }
+
+    dialog {
+      width: min(920px, calc(100vw - 24px));
+      max-height: calc(100dvh - 24px);
+      border: 0; padding: 0;
+      border-radius: 28px;
+      background: var(--card);
+      box-shadow: 0 24px 80px rgba(29,27,23,.22);
+    }
+    dialog::backdrop { background: rgba(29,27,23,.42); }
+    .dlg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .dlg-art {
+      background-color: var(--check-a);
+      background-image:
+        linear-gradient(45deg, var(--check-b) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--check-b) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--check-b) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--check-b) 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+      min-height: 280px;
+      display: flex; align-items: center; justify-content: center;
+      padding: 28px;
+    }
+    .dlg-art img { max-width: 100%; max-height: min(68dvh, 560px); object-fit: contain; }
+    .dlg-body { padding: 22px 22px 26px; overflow: auto; max-height: calc(100dvh - 24px); }
+    .dlg-body h2 { margin: 0 8px 0 0; font-size: 22px; font-weight: 850; letter-spacing: -0.03em; }
+    .head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .x {
+      border: 0; background: var(--paper2); width: 36px; height: 36px; border-radius: 999px;
+      font-size: 20px; cursor: pointer; flex: none;
+    }
+    .meta-grid { display: grid; grid-template-columns: 88px 1fr; gap: 6px 10px; margin: 14px 0; font-size: 13.5px; }
+    .meta-grid dt { color: var(--mute); font-weight: 650; }
+    .meta-grid dd { margin: 0; }
+    .prompt, .path {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+      padding: 10px 12px; font-size: 12.5px; line-height: 1.45; white-space: pre-wrap;
+      font-family: var(--mono); color: var(--ink2); margin: 0 0 8px;
+    }
+    .row-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      border: 0; border-radius: 999px; padding: 8px 14px; font-weight: 750; font-size: 13.5px;
+      cursor: pointer; text-decoration: none;
+    }
+    .btn-ink { background: var(--ink); color: #fff; }
+    .btn-line { background: var(--card); color: var(--ink); border: 1.5px solid var(--ink); }
+    .toast {
+      position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%);
+      background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 650; opacity: 0; pointer-events: none;
+      transition: opacity .2s;
+      z-index: 40;
+    }
+    .toast.show { opacity: 1; }
+
+    footer { border-top: 1px solid var(--line); padding: 22px 0 36px; color: var(--mute); font-size: 13px; }
+    footer a { color: var(--ink2); font-weight: 650; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 760px) {
+      .dlg { grid-template-columns: 1fr; }
+      .dlg-art { min-height: 220px; padding: 18px; }
+      .dlg-art img { max-height: 42dvh; }
+      .dlg-body { max-height: none; }
+      .count { margin-left: 0; width: 100%; }
+      .top-nav a:not(.hub) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="./" aria-label="에셋 모음">
+        <img src="assets/icons/handhoard-icon.webp" alt="" width="34" height="34">
+        <span class="brand-txt"><b>에셋 모음</b><small>한판공방</small></span>
+      </a>
+      <nav class="top-nav" aria-label="바로가기">
+        <a href="https://github.com/ParkBeomMin/game-assets">저장소</a>
+        <a class="hub" href="https://parkbeommin.github.io/game-hub/">게임 허브</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">ASSET LIBRARY</p>
+      <h1>게임에 쓰는 그림을 <em>모아 두고</em> 다시 씁니다</h1>
+      <p class="lede">Muse로 만든 원본을 투명하게 다듬어 보관합니다. 종류·태그·게임으로 찾고, 카드를 눌러 프롬프트와 파일 경로를 복사하거나 내려받으세요.</p>
+    </section>
+
+    <div class="filters">
+      <label class="search">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <circle cx="7" cy="7" r="5.25" stroke="#8a8376" stroke-width="1.6"/>
+          <path d="M11 11.2L14 14.2" stroke="#8a8376" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input type="search" id="q" placeholder="이름, 태그, 프롬프트 검색" autocomplete="off">
+      </label>
+      <div class="chips" id="kind-chips" role="group" aria-label="종류"></div>
+      <div class="chips" id="game-chips" role="group" aria-label="게임"></div>
+      <div class="chips" id="tag-chips" role="group" aria-label="태그"></div>
+      <div class="count" id="count"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer>
+    <div class="wrap">한판공방 에셋 모음 · <a href="https://parkbeommin.github.io/game-hub/">게임 허브</a></div>
+  </footer>
+
+  <dialog id="dlg" aria-labelledby="dlg-title">
+    <div class="dlg">
+      <div class="dlg-art"><img id="dlg-img" alt=""></div>
+      <div class="dlg-body">
+        <div class="head-row">
+          <div>
+            <div class="kind" id="dlg-kind"></div>
+            <h2 id="dlg-title"></h2>
+            <div class="en" id="dlg-en"></div>
+          </div>
+          <button class="x" type="button" id="dlg-close" aria-label="닫기">×</button>
+        </div>
+        <dl class="meta-grid" id="dlg-meta"></dl>
+        <h3 style="margin:8px 0 6px;font-size:13px;">프롬프트</h3>
+        <pre class="prompt" id="dlg-prompt"></pre>
+        <div class="row-btns">
+          <button class="btn btn-ink" type="button" id="copy-prompt">프롬프트 복사</button>
+        </div>
+        <h3 style="margin:8px 0 6px;font-size:13px;">파일</h3>
+        <div id="dlg-files"></div>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+  (function () {
+    var KIND_KO = { board: "보드", piece: "말", background: "배경", icon: "아이콘", ui: "UI", character: "캐릭터", effect: "효과", other: "기타" };
+    var GAME_KO = { handhoard: "한줌모아" };
+    var state = { assets: [], kind: "all", game: "all", tag: "all", q: "" };
+    var current = null;
+
+    function $(id) { return document.getElementById(id); }
+    function toast(msg) {
+      var t = $("toast"); t.textContent = msg; t.classList.add("show");
+      clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove("show"); }, 1600);
+    }
+    function copy(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).then(function () { toast("복사했어요"); });
+      }
+      var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast("복사했어요"); } catch (e) { toast("복사에 실패했어요"); }
+      ta.remove();
+    }
+    function fmtBytes(n) {
+      if (n < 1024) return n + " B";
+      if (n < 1024 * 1024) return (n / 1024).toFixed(n < 10 * 1024 ? 1 : 0) + " KB";
+      return (n / 1024 / 1024).toFixed(2) + " MB";
+    }
+    function previewOf(a) {
+      var f = a.files || {};
+      return (f.web && f.web.path) || (f.master && f.master.path) || (f.raw && f.raw.path) || "";
+    }
+    function unique(arr) {
+      var s = {}, out = [];
+      arr.forEach(function (x) { if (x && !s[x]) { s[x] = 1; out.push(x); } });
+      return out;
+    }
+    function chip(label, value, group, current) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip";
+      b.setAttribute("aria-pressed", value === current ? "true" : "false");
+      b.textContent = label; b.dataset.value = value; b.dataset.group = group;
+      return b;
+    }
+    function buildChips() {
+      var kinds = unique(state.assets.map(function (a) { return a.kind; }));
+      var games = unique(state.assets.reduce(function (acc, a) { return acc.concat(a.games || []); }, []));
+      var tags = unique(state.assets.reduce(function (acc, a) { return acc.concat(a.tags || []); }, []));
+      var kindEl = $("kind-chips"); kindEl.innerHTML = "";
+      kindEl.appendChild(chip("전체 종류", "all", "kind", state.kind));
+      kinds.forEach(function (k) { kindEl.appendChild(chip(KIND_KO[k] || k, k, "kind", state.kind)); });
+      var gameEl = $("game-chips"); gameEl.innerHTML = "";
+      gameEl.appendChild(chip("전체 게임", "all", "game", state.game));
+      games.forEach(function (g) { gameEl.appendChild(chip(GAME_KO[g] || g, g, "game", state.game)); });
+      var tagEl = $("tag-chips"); tagEl.innerHTML = "";
+      if (tags.length) {
+        tagEl.appendChild(chip("전체 태그", "all", "tag", state.tag));
+        tags.slice(0, 10).forEach(function (t) { tagEl.appendChild(chip(t, t, "tag", state.tag)); });
+      }
+    }
+    function filtered() {
+      var q = state.q.trim().toLowerCase();
+      return state.assets.filter(function (a) {
+        if (state.kind !== "all" && a.kind !== state.kind) return false;
+        if (state.game !== "all" && (a.games || []).indexOf(state.game) === -1) return false;
+        if (state.tag !== "all" && (a.tags || []).indexOf(state.tag) === -1) return false;
+        if (!q) return true;
+        var blob = [a.id, a.name && a.name.ko, a.name && a.name.en, a.kind, a.prompt]
+          .concat(a.tags || []).concat(a.games || []).join(" ").toLowerCase();
+        return blob.indexOf(q) !== -1;
+      });
+    }
+    function render() {
+      var list = filtered();
+      $("count").textContent = list.length + " / " + state.assets.length;
+      var grid = $("grid"); grid.innerHTML = "";
+      if (!list.length) {
+        var p = document.createElement("p"); p.className = "empty"; p.textContent = "조건에 맞는 에셋이 없어요.";
+        grid.appendChild(p); return;
+      }
+      list.forEach(function (a) {
+        var btn = document.createElement("button");
+        btn.type = "button"; btn.className = "card"; btn.dataset.id = a.id;
+        var thumb = document.createElement("div");
+        thumb.className = "thumb" + (a.kind === "background" ? " bg-fill" : "");
+        var img = document.createElement("img");
+        img.src = previewOf(a); img.alt = (a.name && a.name.ko) || a.id; img.loading = "lazy";
+        thumb.appendChild(img);
+        var body = document.createElement("div"); body.className = "body";
+        var k = document.createElement("div"); k.className = "kind"; k.textContent = KIND_KO[a.kind] || a.kind;
+        var h = document.createElement("h2"); h.textContent = (a.name && a.name.ko) || a.id;
+        var en = document.createElement("div"); en.className = "en"; en.textContent = (a.name && a.name.en) || "";
+        var tags = document.createElement("div"); tags.className = "tags";
+        (a.games || []).concat(a.tags || []).slice(0, 5).forEach(function (t) {
+          var s = document.createElement("span"); s.className = "tag"; s.textContent = GAME_KO[t] || t;
+          tags.appendChild(s);
+        });
+        body.appendChild(k); body.appendChild(h); if (en.textContent) body.appendChild(en); body.appendChild(tags);
+        btn.appendChild(thumb); btn.appendChild(body);
+        btn.addEventListener("click", function () { openDlg(a); });
+        grid.appendChild(btn);
+      });
+    }
+    function openDlg(a) {
+      current = a;
+      $("dlg-kind").textContent = KIND_KO[a.kind] || a.kind;
+      $("dlg-title").textContent = (a.name && a.name.ko) || a.id;
+      $("dlg-en").textContent = (a.name && a.name.en) || "";
+      $("dlg-img").src = previewOf(a);
+      $("dlg-img").alt = (a.name && a.name.ko) || a.id;
+      $("dlg-prompt").textContent = a.prompt || "(프롬프트 없음)";
+      var meta = $("dlg-meta"); meta.innerHTML = "";
+      function row(k, v) {
+        var dt = document.createElement("dt"); dt.textContent = k;
+        var dd = document.createElement("dd"); dd.textContent = v;
+        meta.appendChild(dt); meta.appendChild(dd);
+      }
+      row("id", a.id);
+      row("도구", a.tool + (a.toolUrl ? " · 대화 링크" : ""));
+      if (a.toolUrl) {
+        meta.lastChild.innerHTML = "";
+        var link = document.createElement("a"); link.href = a.toolUrl; link.target = "_blank"; link.rel = "noopener";
+        link.textContent = a.tool + " 대화";
+        meta.lastChild.appendChild(link);
+      }
+      row("만든 날", a.created || "—");
+      row("게임", (a.games || []).map(function (g) { return GAME_KO[g] || g; }).join(", ") || "—");
+      row("태그", (a.tags || []).join(", ") || "—");
+      if (a.meta && a.meta.pockets) row("보드 좌표", a.files && a.files.meta ? a.files.meta.path : "meta.pockets");
+      var box = $("dlg-files"); box.innerHTML = "";
+      Object.keys(a.files || {}).forEach(function (role) {
+        var f = a.files[role];
+        var path = f.path;
+        var pre = document.createElement("pre"); pre.className = "path";
+        var dim = (f.width && f.height) ? " · " + f.width + "×" + f.height : "";
+        var tr = f.transparent ? " · 투명" : "";
+        pre.textContent = role + "  " + path + "  (" + fmtBytes(f.bytes) + dim + tr + ")";
+        box.appendChild(pre);
+        var rowb = document.createElement("div"); rowb.className = "row-btns";
+        var c = document.createElement("button"); c.type = "button"; c.className = "btn btn-line"; c.textContent = "경로 복사";
+        c.addEventListener("click", function () { copy(path); });
+        var d = document.createElement("a"); d.className = "btn btn-ink"; d.textContent = "다운로드";
+        d.href = path; d.download = path.split("/").pop();
+        rowb.appendChild(c); rowb.appendChild(d); box.appendChild(rowb);
+      });
+      $("dlg").showModal();
+    }
+
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest(".chip");
+      if (!b) return;
+      state[b.dataset.group] = b.dataset.value;
+      buildChips(); render();
+    });
+    $("q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
+    $("dlg-close").addEventListener("click", function () { $("dlg").close(); });
+    $("dlg").addEventListener("click", function (e) { if (e.target === $("dlg")) $("dlg").close(); });
+    $("copy-prompt").addEventListener("click", function () { if (current) copy(current.prompt || ""); });
+
+    fetch("manifest.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error("manifest " + r.status); return r.json(); })
+      .then(function (man) {
+        state.assets = man.assets || [];
+        buildChips(); render();
+      })
+      .catch(function (err) {
+        $("grid").innerHTML = '<p class="empty">목록을 불러오지 못했어요. (' + err.message + ")</p>";
+      });
+  })();
+  </script>
+</body>
+</html>

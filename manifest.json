@@ -1,0 +1,627 @@
+{
+  "version": 1,
+  "title": {
+    "ko": "에셋 모음",
+    "en": "Asset library"
+  },
+  "brand": {
+    "ko": "한판공방",
+    "en": "Hanpan Gongbang"
+  },
+  "updated": "2026-12-03",
+  "styleDefault": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+  "museThread": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+  "assets": [
+    {
+      "id": "handhoard-board",
+      "name": {
+        "ko": "한줌모아 보드",
+        "en": "Handhoard board"
+      },
+      "kind": "board",
+      "tags": [
+        "mancala",
+        "kalah",
+        "wood",
+        "board",
+        "top-down"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: Perfectly straight top-down orthographic view of a polished light-wood mancala board, exactly 6 round carved pits in the top row and exactly 6 round carved pits in the bottom row (12 pits total, evenly spaced, same size), plus one long oval store at the left end and one at the right end. All pits and stores are EMPTY, no stones or pebbles anywhere, nothing around the board. Centered on a plain white background, board fills most of the width. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/handhoard/board.webp",
+          "bytes": 152112,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/boards/handhoard-board.png",
+          "bytes": 1036667,
+          "format": "png",
+          "width": 1854,
+          "height": 823,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/boards/handhoard-board.webp",
+          "bytes": 127792,
+          "format": "webp",
+          "width": 1854,
+          "height": 823,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/boards/handhoard-board.meta.json",
+          "bytes": 3805,
+          "format": "json"
+        },
+        "overlay": {
+          "path": "assets/boards/handhoard-board-pockets.webp",
+          "bytes": 63198,
+          "format": "webp",
+          "width": 1854,
+          "height": 823,
+          "transparent": false
+        }
+      },
+      "meta": {
+        "coordSpace": "normalized-to-master",
+        "origin": "top-left",
+        "width": 1854,
+        "height": 823,
+        "notes": "cx, cy are 0–1 relative to the cropped master image. Pit r is radius / image width. Store rx is half-width / image width, ry is half-height / image height. Ids p0–p5 are the bottom (south) row left to right; p6–p11 travel right to left along the top row (standard Kalah order). store_south is the right store; store_north is the left store.",
+        "pockets": [
+          {
+            "id": "p11",
+            "row": "top",
+            "index": 0,
+            "kind": "pit",
+            "cx": 0.21521,
+            "cy": 0.27582,
+            "cx_px": 399,
+            "cy_px": 227,
+            "r": 0.05178,
+            "r_px": 96
+          },
+          {
+            "id": "p10",
+            "row": "top",
+            "index": 1,
+            "kind": "pit",
+            "cx": 0.329018,
+            "cy": 0.27582,
+            "cx_px": 610,
+            "cy_px": 227,
+            "r": 0.05178,
+            "r_px": 96
+          },
+          {
+            "id": "p9",
+            "row": "top",
+            "index": 2,
+            "kind": "pit",
+            "cx": 0.442826,
+            "cy": 0.277035,
+            "cx_px": 821,
+            "cy_px": 228,
+            "r": 0.05178,
+            "r_px": 96
+          },
+          {
+            "id": "p8",
+            "row": "top",
+            "index": 3,
+            "kind": "pit",
+            "cx": 0.556095,
+            "cy": 0.279465,
+            "cx_px": 1031,
+            "cy_px": 230,
+            "r": 0.050701,
+            "r_px": 94
+          },
+          {
+            "id": "p7",
+            "row": "top",
+            "index": 4,
+            "kind": "pit",
+            "cx": 0.670982,
+            "cy": 0.277035,
+            "cx_px": 1244,
+            "cy_px": 228,
+            "r": 0.05178,
+            "r_px": 96
+          },
+          {
+            "id": "p6",
+            "row": "top",
+            "index": 5,
+            "kind": "pit",
+            "cx": 0.78425,
+            "cy": 0.27582,
+            "cx_px": 1454,
+            "cy_px": 227,
+            "r": 0.05178,
+            "r_px": 96
+          },
+          {
+            "id": "p0",
+            "row": "bottom",
+            "index": 0,
+            "kind": "pit",
+            "cx": 0.216289,
+            "cy": 0.71932,
+            "cx_px": 401,
+            "cy_px": 592,
+            "r": 0.052319,
+            "r_px": 97
+          },
+          {
+            "id": "p1",
+            "row": "bottom",
+            "index": 1,
+            "kind": "pit",
+            "cx": 0.329018,
+            "cy": 0.716889,
+            "cx_px": 610,
+            "cy_px": 590,
+            "r": 0.052859,
+            "r_px": 98
+          },
+          {
+            "id": "p2",
+            "row": "bottom",
+            "index": 2,
+            "kind": "pit",
+            "cx": 0.443366,
+            "cy": 0.720535,
+            "cx_px": 822,
+            "cy_px": 593,
+            "r": 0.05178,
+            "r_px": 96
+          },
+          {
+            "id": "p3",
+            "row": "bottom",
+            "index": 3,
+            "kind": "pit",
+            "cx": 0.558252,
+            "cy": 0.71932,
+            "cx_px": 1035,
+            "cy_px": 592,
+            "r": 0.052319,
+            "r_px": 97
+          },
+          {
+            "id": "p4",
+            "row": "bottom",
+            "index": 4,
+            "kind": "pit",
+            "cx": 0.670982,
+            "cy": 0.71932,
+            "cx_px": 1244,
+            "cy_px": 592,
+            "r": 0.05178,
+            "r_px": 96
+          },
+          {
+            "id": "p5",
+            "row": "bottom",
+            "index": 5,
+            "kind": "pit",
+            "cx": 0.785868,
+            "cy": 0.71932,
+            "cx_px": 1457,
+            "cy_px": 592,
+            "r": 0.052319,
+            "r_px": 97
+          },
+          {
+            "id": "store_north",
+            "alias": "store_left",
+            "row": "left",
+            "kind": "store",
+            "cx": 0.092772,
+            "cy": 0.494532,
+            "cx_px": 172,
+            "cy_px": 407,
+            "r": 0.052859,
+            "r_px": 98,
+            "rx": 0.052859,
+            "ry": 0.363305,
+            "rx_px": 98,
+            "ry_px": 299
+          },
+          {
+            "id": "store_south",
+            "alias": "store_right",
+            "row": "right",
+            "kind": "store",
+            "cx": 0.911003,
+            "cy": 0.496355,
+            "cx_px": 1689,
+            "cy_px": 408,
+            "r": 0.053937,
+            "r_px": 100,
+            "rx": 0.053937,
+            "ry": 0.365128,
+            "rx_px": 100,
+            "ry_px": 300
+          }
+        ],
+        "cropFromRaw": {
+          "x0": 33,
+          "y0": 240,
+          "x1": 1887,
+          "y1": 1063,
+          "rawWidth": 1920,
+          "rawHeight": 1280
+        }
+      }
+    },
+    {
+      "id": "handhoard-pebbles",
+      "name": {
+        "ko": "한줌모아 돌 시트",
+        "en": "Handhoard pebble sheet"
+      },
+      "kind": "piece",
+      "tags": [
+        "mancala",
+        "pebble",
+        "stone",
+        "sheet",
+        "pastel"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 5 smooth glossy pebble stones in different pastel colors, top-down, well separated, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/handhoard/pebbles.webp",
+          "bytes": 95754,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/handhoard-pebbles.png",
+          "bytes": 528553,
+          "format": "png",
+          "width": 1622,
+          "height": 1134,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/handhoard-pebbles.webp",
+          "bytes": 123006,
+          "format": "webp",
+          "width": 1622,
+          "height": 1134,
+          "transparent": true
+        }
+      }
+    },
+    {
+      "id": "handhoard-pebble-pink",
+      "name": {
+        "ko": "한줌모아 돌 (분홍)",
+        "en": "Handhoard pebble (pink)"
+      },
+      "kind": "piece",
+      "tags": [
+        "mancala",
+        "pebble",
+        "stone",
+        "pink",
+        "pastel"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 5 smooth glossy pebble stones in different pastel colors, top-down, well separated, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/handhoard-pebble-pink.png",
+          "bytes": 105722,
+          "format": "png",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/handhoard-pebble-pink.webp",
+          "bytes": 23976,
+          "format": "webp",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        }
+      }
+    },
+    {
+      "id": "handhoard-pebble-teal",
+      "name": {
+        "ko": "한줌모아 돌 (청록)",
+        "en": "Handhoard pebble (teal)"
+      },
+      "kind": "piece",
+      "tags": [
+        "mancala",
+        "pebble",
+        "stone",
+        "teal",
+        "pastel"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 5 smooth glossy pebble stones in different pastel colors, top-down, well separated, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/handhoard-pebble-teal.png",
+          "bytes": 100813,
+          "format": "png",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/handhoard-pebble-teal.webp",
+          "bytes": 21986,
+          "format": "webp",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        }
+      }
+    },
+    {
+      "id": "handhoard-pebble-yellow",
+      "name": {
+        "ko": "한줌모아 돌 (노랑)",
+        "en": "Handhoard pebble (yellow)"
+      },
+      "kind": "piece",
+      "tags": [
+        "mancala",
+        "pebble",
+        "stone",
+        "yellow",
+        "pastel"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 5 smooth glossy pebble stones in different pastel colors, top-down, well separated, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/handhoard-pebble-yellow.png",
+          "bytes": 102395,
+          "format": "png",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/handhoard-pebble-yellow.webp",
+          "bytes": 25546,
+          "format": "webp",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        }
+      }
+    },
+    {
+      "id": "handhoard-pebble-purple",
+      "name": {
+        "ko": "한줌모아 돌 (보라)",
+        "en": "Handhoard pebble (purple)"
+      },
+      "kind": "piece",
+      "tags": [
+        "mancala",
+        "pebble",
+        "stone",
+        "purple",
+        "pastel"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 5 smooth glossy pebble stones in different pastel colors, top-down, well separated, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/handhoard-pebble-purple.png",
+          "bytes": 99714,
+          "format": "png",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/handhoard-pebble-purple.webp",
+          "bytes": 25736,
+          "format": "webp",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        }
+      }
+    },
+    {
+      "id": "handhoard-pebble-apricot",
+      "name": {
+        "ko": "한줌모아 돌 (살구)",
+        "en": "Handhoard pebble (apricot)"
+      },
+      "kind": "piece",
+      "tags": [
+        "mancala",
+        "pebble",
+        "stone",
+        "apricot",
+        "pastel"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A set of 5 smooth glossy pebble stones in different pastel colors, top-down, well separated, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "master": {
+          "path": "assets/pieces/handhoard-pebble-apricot.png",
+          "bytes": 106574,
+          "format": "png",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/handhoard-pebble-apricot.webp",
+          "bytes": 25560,
+          "format": "webp",
+          "width": 528,
+          "height": 528,
+          "transparent": true
+        }
+      }
+    },
+    {
+      "id": "handhoard-background",
+      "name": {
+        "ko": "한줌모아 배경",
+        "en": "Handhoard background"
+      },
+      "kind": "background",
+      "tags": [
+        "mancala",
+        "background",
+        "pastel",
+        "teal",
+        "portrait",
+        "9:16"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A soft pastel teal portrait 9:16 game background with subtle leaf and wood-grain shapes, nothing in the center. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/handhoard/background.webp",
+          "bytes": 231852,
+          "format": "webp",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/backgrounds/handhoard-background.png",
+          "bytes": 1263542,
+          "format": "png",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/backgrounds/handhoard-background.webp",
+          "bytes": 196582,
+          "format": "webp",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        }
+      }
+    },
+    {
+      "id": "handhoard-icon",
+      "name": {
+        "ko": "한줌모아 아이콘",
+        "en": "Handhoard icon"
+      },
+      "kind": "icon",
+      "tags": [
+        "mancala",
+        "icon",
+        "app",
+        "rounded-square"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A cute rounded-square game app icon: a small mancala board with a handful of colorful pebbles, no text. Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "handhoard"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/handhoard/icon.webp",
+          "bytes": 254524,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/icons/handhoard-icon.png",
+          "bytes": 1447671,
+          "format": "png",
+          "width": 1492,
+          "height": 1492,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/icons/handhoard-icon.webp",
+          "bytes": 189772,
+          "format": "webp",
+          "width": 1492,
+          "height": 1492,
+          "transparent": true
+        }
+      }
+    }
+  ],
+  "notes": {
+    "ko": "raw/handhoard/board-v1.webp는 구덩이가 5개인 실패작이라 목록에 넣지 않았습니다. 프롬프트는 2026-12-03 Muse 대화에서 가져온 원문입니다.",
+    "en": "raw/handhoard/board-v1.webp is a rejected 5-pit attempt and is not catalogued. Prompts are the original Muse messages from 2026-12-03."
+  }
+}

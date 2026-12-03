@@ -3445,6 +3445,695 @@
       "used_in": [
         "https://parkbeommin.github.io/cuehop/"
       ]
+    },
+    {
+      "id": "quiltrun-table",
+      "name": {
+        "ko": "퀼트런 재봉 테이블",
+        "en": "Quiltrun sewing table"
+      },
+      "kind": "background",
+      "tags": [
+        "table",
+        "wood",
+        "sewing"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/table.webp",
+          "bytes": 240738,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/backgrounds/quiltrun-table.png",
+          "bytes": 1403431,
+          "format": "png",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/backgrounds/quiltrun-table.webp",
+          "bytes": 207176,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "meta": {
+          "path": "assets/backgrounds/quiltrun-table.meta.json",
+          "bytes": 246,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "width": 1920,
+        "height": 1280,
+        "tray": {
+          "x": 0.23125,
+          "y": 0.28046875,
+          "w": 0.54375,
+          "h": 0.528125
+        },
+        "well": {
+          "x": 0.32708333333333334,
+          "y": 0.28046875,
+          "w": 0.35208333333333336,
+          "h": 0.528125
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-cloth",
+      "name": {
+        "ko": "퀼트런 밑천",
+        "en": "Quiltrun backing cloth"
+      },
+      "kind": "other",
+      "tags": [
+        "cloth",
+        "quilt",
+        "texture",
+        "backing"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/cloth.webp",
+          "bytes": 581274,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/textures/quiltrun-cloth.png",
+          "bytes": 3196005,
+          "format": "png",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/textures/quiltrun-cloth.webp",
+          "bytes": 208252,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatches",
+      "name": {
+        "ko": "퀼트런 천 조각 모음",
+        "en": "Quiltrun fabric swatches"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "set"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatches.png",
+          "bytes": 1460233,
+          "format": "png",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatches.webp",
+          "bytes": 166340,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-lime",
+      "name": {
+        "ko": "퀼트런 라임 천",
+        "en": "Quiltrun lime swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "lime"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-lime.png",
+          "bytes": 215762,
+          "format": "png",
+          "width": 446,
+          "height": 444,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-lime.webp",
+          "bytes": 33014,
+          "format": "webp",
+          "width": 446,
+          "height": 444,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-red",
+      "name": {
+        "ko": "퀼트런 빨강 천",
+        "en": "Quiltrun red swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "red"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-red.png",
+          "bytes": 161107,
+          "format": "png",
+          "width": 442,
+          "height": 443,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-red.webp",
+          "bytes": 26386,
+          "format": "webp",
+          "width": 442,
+          "height": 443,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-sky",
+      "name": {
+        "ko": "퀼트런 하늘 천",
+        "en": "Quiltrun sky swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "sky"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-sky.png",
+          "bytes": 226753,
+          "format": "png",
+          "width": 442,
+          "height": 444,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-sky.webp",
+          "bytes": 35116,
+          "format": "webp",
+          "width": 442,
+          "height": 444,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-pink",
+      "name": {
+        "ko": "퀼트런 분홍 천",
+        "en": "Quiltrun pink swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "pink"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-pink.png",
+          "bytes": 178068,
+          "format": "png",
+          "width": 443,
+          "height": 443,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-pink.webp",
+          "bytes": 23802,
+          "format": "webp",
+          "width": 443,
+          "height": 443,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-indigo",
+      "name": {
+        "ko": "퀼트런 남색 천",
+        "en": "Quiltrun indigo swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "indigo"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-indigo.png",
+          "bytes": 145821,
+          "format": "png",
+          "width": 447,
+          "height": 441,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-indigo.webp",
+          "bytes": 23410,
+          "format": "webp",
+          "width": 447,
+          "height": 441,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-cyan",
+      "name": {
+        "ko": "퀼트런 시안 천",
+        "en": "Quiltrun cyan swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "cyan"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-cyan.png",
+          "bytes": 132751,
+          "format": "png",
+          "width": 445,
+          "height": 445,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-cyan.webp",
+          "bytes": 20408,
+          "format": "webp",
+          "width": 445,
+          "height": 445,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-rose",
+      "name": {
+        "ko": "퀼트런 장미 천",
+        "en": "Quiltrun rose swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "rose"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-rose.png",
+          "bytes": 220191,
+          "format": "png",
+          "width": 441,
+          "height": 441,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-rose.webp",
+          "bytes": 35108,
+          "format": "webp",
+          "width": 441,
+          "height": 441,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-swatch-olive",
+      "name": {
+        "ko": "퀼트런 올리브 천",
+        "en": "Quiltrun olive-gold swatch"
+      },
+      "kind": "piece",
+      "tags": [
+        "fabric",
+        "swatch",
+        "olive"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/swatches.webp",
+          "bytes": 236236,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/quiltrun-swatch-olive.png",
+          "bytes": 218169,
+          "format": "png",
+          "width": 445,
+          "height": 441,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/quiltrun-swatch-olive.webp",
+          "bytes": 34952,
+          "format": "webp",
+          "width": 445,
+          "height": 441,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-needle",
+      "name": {
+        "ko": "퀼트런 바늘 골무",
+        "en": "Quiltrun needle thimble"
+      },
+      "kind": "character",
+      "tags": [
+        "needle",
+        "thimble",
+        "player"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/needle.webp",
+          "bytes": 104616,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/characters/quiltrun-needle.png",
+          "bytes": 386985,
+          "format": "png",
+          "width": 667,
+          "height": 1346,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/characters/quiltrun-needle.webp",
+          "bytes": 57732,
+          "format": "webp",
+          "width": 667,
+          "height": 1346,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/characters/quiltrun-needle.meta.json",
+          "bytes": 188,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "tip": {
+          "cx": 0.2887224420576597,
+          "cy": 0.9757417241127323
+        },
+        "body": {
+          "cx": 0.5466792608920484,
+          "cy": 0.2843664757250717
+        },
+        "width": 667,
+        "height": 1346
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
+    },
+    {
+      "id": "quiltrun-icon",
+      "name": {
+        "ko": "퀼트런 아이콘",
+        "en": "Quiltrun icon"
+      },
+      "kind": "icon",
+      "tags": [
+        "app",
+        "quilt",
+        "needle"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-03",
+      "games": [
+        "quiltrun"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/quiltrun/icon.webp",
+          "bytes": 295528,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/icons/quiltrun-icon.png",
+          "bytes": 1944429,
+          "format": "png",
+          "width": 1484,
+          "height": 1485,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/icons/quiltrun-icon.webp",
+          "bytes": 186622,
+          "format": "webp",
+          "width": 1484,
+          "height": 1485,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/quiltrun/"
+      ]
     }
   ],
   "notes": {

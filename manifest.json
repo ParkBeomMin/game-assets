@@ -645,6 +645,566 @@
           "transparent": true
         }
       }
+    },
+    {
+      "id": "threadrow-bead-a",
+      "name": {
+        "ko": "알꿰기 구슬 A",
+        "en": "Threadrow bead A"
+      },
+      "kind": "piece",
+      "tags": [
+        "threadrow",
+        "bead",
+        "persimmon",
+        "round",
+        "hole"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A single round glossy wooden bead with a clean circular hole through the centre, persimmon or warm vermilion colour, front view, isolated on a plain white background. No string, no extra decorations, no text. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "threadrow"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/threadrow/bead-a.webp",
+          "bytes": 113132,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/threadrow-bead-a.png",
+          "bytes": 260645,
+          "format": "png",
+          "width": 640,
+          "height": 640,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/threadrow-bead-a.webp",
+          "bytes": 48008,
+          "format": "webp",
+          "width": 640,
+          "height": 640,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/threadrow/"
+      ]
+    },
+    {
+      "id": "threadrow-bead-b",
+      "name": {
+        "ko": "알꿰기 구슬 B",
+        "en": "Threadrow bead B"
+      },
+      "kind": "piece",
+      "tags": [
+        "threadrow",
+        "bead",
+        "indigo",
+        "bicone"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A single bicone abacus-style bead, flattened hexagonal silhouette, two shallow horizontal grooves, glossy indigo-blue, front view, isolated on a plain white background. No hole required, no string, no text. Same overall size as a round bead would be. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "threadrow"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/threadrow/bead-b.webp",
+          "bytes": 97988,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/threadrow-bead-b.png",
+          "bytes": 211667,
+          "format": "png",
+          "width": 640,
+          "height": 640,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/threadrow-bead-b.webp",
+          "bytes": 33798,
+          "format": "webp",
+          "width": 640,
+          "height": 640,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/threadrow/"
+      ]
+    },
+    {
+      "id": "threadrow-background",
+      "name": {
+        "ko": "알꿰기 배경",
+        "en": "Threadrow background"
+      },
+      "kind": "background",
+      "tags": [
+        "threadrow",
+        "hanji",
+        "paper",
+        "portrait"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A soft portrait 9:16 background of handmade cream-beige Korean paper (hanji), gentle fiber and warm light, the centre kept plain so a wooden bead rack can sit on it. No objects, no typography, no ink marks that look like letters. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "threadrow"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/threadrow/background.webp",
+          "bytes": 206578,
+          "format": "webp",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/backgrounds/threadrow-background.png",
+          "bytes": 143536,
+          "format": "png",
+          "width": 645,
+          "height": 1146,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/backgrounds/threadrow-background.webp",
+          "bytes": 18860,
+          "format": "webp",
+          "width": 645,
+          "height": 1146,
+          "transparent": false
+        }
+      },
+      "meta": {
+        "cropFromRaw": {
+          "x0": 253,
+          "y0": 451,
+          "x1": 898,
+          "y1": 1597,
+          "rawWidth": 1152,
+          "rawHeight": 2048,
+          "inset": 0.22
+        },
+        "reason": "trimmed torn-fiber border; kept 9:16 paper centre",
+        "width": 645,
+        "height": 1146
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/threadrow/"
+      ]
+    },
+    {
+      "id": "threadrow-icon",
+      "name": {
+        "ko": "알꿰기 아이콘",
+        "en": "Threadrow icon"
+      },
+      "kind": "icon",
+      "tags": [
+        "threadrow",
+        "icon",
+        "app",
+        "rounded-square"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A cute rounded-square game app icon: a small wooden 7-rod bead rack with a few persimmon and indigo beads at the bottom, cream paper behind it, no text. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "threadrow"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/threadrow/icon.webp",
+          "bytes": 235772,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/icons/threadrow-icon.png",
+          "bytes": 1470250,
+          "format": "png",
+          "width": 1368,
+          "height": 1368,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/icons/threadrow-icon.webp",
+          "bytes": 188476,
+          "format": "webp",
+          "width": 1368,
+          "height": 1368,
+          "transparent": true
+        }
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/threadrow/"
+      ]
+    },
+    {
+      "id": "threadrow-rack",
+      "name": {
+        "ko": "알꿰기 랙",
+        "en": "Threadrow rack"
+      },
+      "kind": "board",
+      "tags": [
+        "threadrow",
+        "rack",
+        "wood",
+        "rods"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "Please generate an image: A perfectly straight front view of an empty wooden bead rack, slightly recessed like a table-top frame. Exactly 7 vertical rods, evenly spaced, same thickness, smooth along their full length, with no holes, grooves, notches, rings, or marks. Room for 6 beads to stack from the bottom on each rod. No beads, no thread, no numbers. Warm walnut wood, paper-colored inside the frame. Rack centered, filling most of the width, on a plain white background. Bright, soft, cute 3D casual mobile game style, clean, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "created": "2026-12-03",
+      "games": [
+        "threadrow"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/threadrow/rack.webp",
+          "bytes": 210004,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/boards/threadrow-rack.png",
+          "bytes": 1355416,
+          "format": "png",
+          "width": 1616,
+          "height": 1185,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/boards/threadrow-rack.webp",
+          "bytes": 176650,
+          "format": "webp",
+          "width": 1616,
+          "height": 1185,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/boards/threadrow-rack.meta.json",
+          "bytes": 6154,
+          "format": "json"
+        }
+      },
+      "meta": {
+        "width": 1616,
+        "height": 1185,
+        "aspect": 1.3637130801687765,
+        "cropFromRaw": {
+          "x0": 150,
+          "y0": 48,
+          "x1": 1766,
+          "y1": 1233,
+          "rawWidth": 1920,
+          "rawHeight": 1280
+        },
+        "inner": {
+          "x0": 0.0988118811881188,
+          "y0": 0.16286919831223629,
+          "x1": 0.900569306930693,
+          "y1": 0.9012658227848102
+        },
+        "rodPitch": 0.11741955444108887,
+        "beadDiameter": 0.08386138613861385,
+        "beadDiameterY": 0.11436286919831222,
+        "rowPitch": 0.1191279887482419,
+        "rods": [
+          {
+            "id": "c0",
+            "cx": 0.14727722776515817,
+            "x0": 0.1188118811881188,
+            "x1": 0.1707920792079208,
+            "y0": 0.012658227848101266,
+            "y1": 0.9881856540084388,
+            "halfW": 0.02599009900990099
+          },
+          {
+            "id": "c1",
+            "cx": 0.2592821781666311,
+            "x0": 0.2376237623762376,
+            "x1": 0.28898514851485146,
+            "y0": 0.01181434599156118,
+            "y1": 0.9890295358649789,
+            "halfW": 0.02568069306930693
+          },
+          {
+            "id": "c2",
+            "cx": 0.3842821782629818,
+            "x0": 0.3558168316831683,
+            "x1": 0.40717821782178215,
+            "y0": 0.01181434599156118,
+            "y1": 0.9890295358649789,
+            "halfW": 0.02568069306930693
+          },
+          {
+            "id": "c3",
+            "cx": 0.501657990033996,
+            "x0": 0.47339108910891087,
+            "x1": 0.5247524752475248,
+            "y0": 0.01181434599156118,
+            "y1": 0.9890295358649789,
+            "halfW": 0.02568069306930693
+          },
+          {
+            "id": "c4",
+            "cx": 0.6142498499965131,
+            "x0": 0.5909653465346535,
+            "x1": 0.6423267326732673,
+            "y0": 0.01181434599156118,
+            "y1": 0.9890295358649789,
+            "halfW": 0.02568069306930693
+          },
+          {
+            "id": "c5",
+            "cx": 0.7336014851047608,
+            "x0": 0.7103960396039604,
+            "x1": 0.7617574257425742,
+            "y0": 0.01181434599156118,
+            "y1": 0.9890295358649789,
+            "halfW": 0.02568069306930693
+          },
+          {
+            "id": "c6",
+            "cx": 0.8517945544116915,
+            "x0": 0.8285891089108911,
+            "x1": 0.880569306930693,
+            "y0": 0.012658227848101266,
+            "y1": 0.9881856540084388,
+            "halfW": 0.02599009900990099
+          }
+        ],
+        "rows": [
+          {
+            "id": "r0",
+            "cy": 0.8298874824191279
+          },
+          {
+            "id": "r1",
+            "cy": 0.7107594936708861
+          },
+          {
+            "id": "r2",
+            "cy": 0.591631504922644
+          },
+          {
+            "id": "r3",
+            "cy": 0.4725035161744022
+          },
+          {
+            "id": "r4",
+            "cy": 0.35337552742616035
+          },
+          {
+            "id": "r5",
+            "cy": 0.23424753867791845
+          }
+        ],
+        "cells": {
+          "c0r0": {
+            "cx": 0.14727722776515817,
+            "cy": 0.8298874824191279
+          },
+          "c0r1": {
+            "cx": 0.14727722776515817,
+            "cy": 0.7107594936708861
+          },
+          "c0r2": {
+            "cx": 0.14727722776515817,
+            "cy": 0.591631504922644
+          },
+          "c0r3": {
+            "cx": 0.14727722776515817,
+            "cy": 0.4725035161744022
+          },
+          "c0r4": {
+            "cx": 0.14727722776515817,
+            "cy": 0.35337552742616035
+          },
+          "c0r5": {
+            "cx": 0.14727722776515817,
+            "cy": 0.23424753867791845
+          },
+          "c1r0": {
+            "cx": 0.2592821781666311,
+            "cy": 0.8298874824191279
+          },
+          "c1r1": {
+            "cx": 0.2592821781666311,
+            "cy": 0.7107594936708861
+          },
+          "c1r2": {
+            "cx": 0.2592821781666311,
+            "cy": 0.591631504922644
+          },
+          "c1r3": {
+            "cx": 0.2592821781666311,
+            "cy": 0.4725035161744022
+          },
+          "c1r4": {
+            "cx": 0.2592821781666311,
+            "cy": 0.35337552742616035
+          },
+          "c1r5": {
+            "cx": 0.2592821781666311,
+            "cy": 0.23424753867791845
+          },
+          "c2r0": {
+            "cx": 0.3842821782629818,
+            "cy": 0.8298874824191279
+          },
+          "c2r1": {
+            "cx": 0.3842821782629818,
+            "cy": 0.7107594936708861
+          },
+          "c2r2": {
+            "cx": 0.3842821782629818,
+            "cy": 0.591631504922644
+          },
+          "c2r3": {
+            "cx": 0.3842821782629818,
+            "cy": 0.4725035161744022
+          },
+          "c2r4": {
+            "cx": 0.3842821782629818,
+            "cy": 0.35337552742616035
+          },
+          "c2r5": {
+            "cx": 0.3842821782629818,
+            "cy": 0.23424753867791845
+          },
+          "c3r0": {
+            "cx": 0.501657990033996,
+            "cy": 0.8298874824191279
+          },
+          "c3r1": {
+            "cx": 0.501657990033996,
+            "cy": 0.7107594936708861
+          },
+          "c3r2": {
+            "cx": 0.501657990033996,
+            "cy": 0.591631504922644
+          },
+          "c3r3": {
+            "cx": 0.501657990033996,
+            "cy": 0.4725035161744022
+          },
+          "c3r4": {
+            "cx": 0.501657990033996,
+            "cy": 0.35337552742616035
+          },
+          "c3r5": {
+            "cx": 0.501657990033996,
+            "cy": 0.23424753867791845
+          },
+          "c4r0": {
+            "cx": 0.6142498499965131,
+            "cy": 0.8298874824191279
+          },
+          "c4r1": {
+            "cx": 0.6142498499965131,
+            "cy": 0.7107594936708861
+          },
+          "c4r2": {
+            "cx": 0.6142498499965131,
+            "cy": 0.591631504922644
+          },
+          "c4r3": {
+            "cx": 0.6142498499965131,
+            "cy": 0.4725035161744022
+          },
+          "c4r4": {
+            "cx": 0.6142498499965131,
+            "cy": 0.35337552742616035
+          },
+          "c4r5": {
+            "cx": 0.6142498499965131,
+            "cy": 0.23424753867791845
+          },
+          "c5r0": {
+            "cx": 0.7336014851047608,
+            "cy": 0.8298874824191279
+          },
+          "c5r1": {
+            "cx": 0.7336014851047608,
+            "cy": 0.7107594936708861
+          },
+          "c5r2": {
+            "cx": 0.7336014851047608,
+            "cy": 0.591631504922644
+          },
+          "c5r3": {
+            "cx": 0.7336014851047608,
+            "cy": 0.4725035161744022
+          },
+          "c5r4": {
+            "cx": 0.7336014851047608,
+            "cy": 0.35337552742616035
+          },
+          "c5r5": {
+            "cx": 0.7336014851047608,
+            "cy": 0.23424753867791845
+          },
+          "c6r0": {
+            "cx": 0.8517945544116915,
+            "cy": 0.8298874824191279
+          },
+          "c6r1": {
+            "cx": 0.8517945544116915,
+            "cy": 0.7107594936708861
+          },
+          "c6r2": {
+            "cx": 0.8517945544116915,
+            "cy": 0.591631504922644
+          },
+          "c6r3": {
+            "cx": 0.8517945544116915,
+            "cy": 0.4725035161744022
+          },
+          "c6r4": {
+            "cx": 0.8517945544116915,
+            "cy": 0.35337552742616035
+          },
+          "c6r5": {
+            "cx": 0.8517945544116915,
+            "cy": 0.23424753867791845
+          }
+        },
+        "note": "cx, cy are 0-1 relative to the cropped master. r0 is the bottom bead slot, r5 the top. c0 is the left rod."
+      },
+      "used_in": [
+        "https://parkbeommin.github.io/threadrow/"
+      ]
     }
   ],
   "notes": {

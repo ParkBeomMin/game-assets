@@ -1,0 +1,14 @@
+{
+  "cropFromRaw": {
+    "x0": 253,
+    "y0": 451,
+    "x1": 898,
+    "y1": 1597,
+    "rawWidth": 1152,
+    "rawHeight": 2048,
+    "inset": 0.22
+  },
+  "reason": "trimmed torn-fiber border; kept 9:16 paper centre",
+  "width": 645,
+  "height": 1146
+}

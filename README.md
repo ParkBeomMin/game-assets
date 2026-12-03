@@ -73,3 +73,16 @@ python tools/add_asset.py \
 | `handhoard-icon` | icon | 둥근 사각 앱 아이콘 |
 
 `raw/handhoard/board-v1.webp`는 구덩이가 5개로 나온 실패작이라 카탈로그에 없습니다.
+
+알꿰기(Threadrow) 묶음 (2026-12-03).
+
+| id | 종류 | 설명 |
+| --- | --- | --- |
+| `threadrow-rack` | board | 빈 나무 구슬 랙, 막대 7개, 구멍 없음 (6줄 좌표는 메타데이터) |
+| `threadrow-bead-a` | piece | 감색(persimmon) 둥근 구슬, 가운데 구멍 |
+| `threadrow-bead-b` | piece | 남색(indigo) 바이콘 구슬 |
+| `threadrow-background` | background | 한지 질감 배경 (찢긴 가장자리는 가운데를 잘라 씀) |
+| `threadrow-icon` | icon | 둥근 사각 앱 아이콘 |
+
+`raw/threadrow/rack-v1.webp`는 막대마다 구멍이 5개로 나와 6줄 게임과 맞지 않아 카탈로그에 없습니다.
+

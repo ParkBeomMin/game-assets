@@ -34,6 +34,9 @@
       "games": [
         "handhoard"
       ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
+      ],
       "files": {
         "raw": {
           "path": "raw/handhoard/board.webp",
@@ -289,6 +292,9 @@
       "games": [
         "handhoard"
       ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
+      ],
       "files": {
         "raw": {
           "path": "raw/handhoard/pebbles.webp",
@@ -338,6 +344,9 @@
       "games": [
         "handhoard"
       ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
+      ],
       "files": {
         "master": {
           "path": "assets/pieces/handhoard-pebble-pink.png",
@@ -378,6 +387,9 @@
       "created": "2026-12-03",
       "games": [
         "handhoard"
+      ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
       ],
       "files": {
         "master": {
@@ -420,6 +432,9 @@
       "games": [
         "handhoard"
       ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
+      ],
       "files": {
         "master": {
           "path": "assets/pieces/handhoard-pebble-yellow.png",
@@ -460,6 +475,9 @@
       "created": "2026-12-03",
       "games": [
         "handhoard"
+      ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
       ],
       "files": {
         "master": {
@@ -502,6 +520,9 @@
       "games": [
         "handhoard"
       ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
+      ],
       "files": {
         "master": {
           "path": "assets/pieces/handhoard-pebble-apricot.png",
@@ -543,6 +564,9 @@
       "created": "2026-12-03",
       "games": [
         "handhoard"
+      ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
       ],
       "files": {
         "raw": {
@@ -591,6 +615,9 @@
       "created": "2026-12-03",
       "games": [
         "handhoard"
+      ],
+      "used_in": [
+        "https://parkbeommin.github.io/handhoard/"
       ],
       "files": {
         "raw": {

@@ -1,0 +1,17 @@
+{
+  "nineSlice": {
+    "left": 0.1825,
+    "top": 0.195,
+    "right": 0.1844,
+    "bottom": 0.1819
+  },
+  "inner": {
+    "x": 0.1825,
+    "y": 0.195,
+    "w": 0.6331,
+    "h": 0.6231
+  },
+  "width": 1600,
+  "height": 1600,
+  "note": "Normalized insets from each edge to the flat cream soil, inside the teal rim and the soil corner rounding. Use for 9-slice on 3×3 / 4×4 / 5×5 boards."
+}

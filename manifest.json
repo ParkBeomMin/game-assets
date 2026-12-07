@@ -8,7 +8,7 @@
     "ko": "한판공방",
     "en": "Hanpan Gongbang"
   },
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "styleDefault": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
   "museThread": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
   "assets": [
@@ -4134,6 +4134,1026 @@
       "used_in": [
         "https://parkbeommin.github.io/quiltrun/"
       ]
+    },
+    {
+      "id": "db8-bg-meadow",
+      "name": {
+        "ko": "말뚝텃밭 풀밭 배경",
+        "en": "Pegpatch meadow background"
+      },
+      "kind": "background",
+      "tags": [
+        "meadow",
+        "garden",
+        "backdrop",
+        "9:16"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/bg-meadow.webp",
+          "bytes": 431586,
+          "format": "webp",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/backgrounds/db8-bg-meadow.png",
+          "bytes": 2112060,
+          "format": "png",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/backgrounds/db8-bg-meadow.webp",
+          "bytes": 256256,
+          "format": "webp",
+          "width": 1152,
+          "height": 2048,
+          "transparent": false
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-board-plate",
+      "name": {
+        "ko": "말뚝텃밭 판 받침",
+        "en": "Pegpatch board plate"
+      },
+      "kind": "board",
+      "tags": [
+        "frame",
+        "wood",
+        "garden-bed",
+        "9-slice"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/board-plate.webp",
+          "bytes": 126892,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/boards/db8-board-plate.png",
+          "bytes": 1007814,
+          "format": "png",
+          "width": 1600,
+          "height": 1600,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/boards/db8-board-plate.webp",
+          "bytes": 160052,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/boards/db8-board-plate.meta.json",
+          "bytes": 390,
+          "format": "json"
+        }
+      },
+      "used_in": [],
+      "meta": {
+        "nineSlice": {
+          "left": 0.1825,
+          "top": 0.195,
+          "right": 0.1844,
+          "bottom": 0.1819
+        },
+        "inner": {
+          "x": 0.1825,
+          "y": 0.195,
+          "w": 0.6331,
+          "h": 0.6231
+        },
+        "width": 1600,
+        "height": 1600,
+        "note": "Normalized insets from each edge to the flat cream soil, inside the teal rim and the soil corner rounding. Use for 9-slice on 3×3 / 4×4 / 5×5 boards."
+      }
+    },
+    {
+      "id": "db8-post",
+      "name": {
+        "ko": "말뚝텃밭 말뚝",
+        "en": "Pegpatch fence peg"
+      },
+      "kind": "piece",
+      "tags": [
+        "peg",
+        "post",
+        "dot",
+        "wood"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/post.webp",
+          "bytes": 103572,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/db8-post.png",
+          "bytes": 54361,
+          "format": "png",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/db8-post.webp",
+          "bytes": 11352,
+          "format": "webp",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-rail",
+      "name": {
+        "ko": "말뚝텃밭 울타리 살",
+        "en": "Pegpatch fence rail"
+      },
+      "kind": "piece",
+      "tags": [
+        "rail",
+        "fence",
+        "line",
+        "wood"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/rail.webp",
+          "bytes": 154094,
+          "format": "webp",
+          "width": 2480,
+          "height": 992,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/db8-rail.png",
+          "bytes": 44481,
+          "format": "png",
+          "width": 512,
+          "height": 96,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/db8-rail.webp",
+          "bytes": 9490,
+          "format": "webp",
+          "width": 512,
+          "height": 96,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-soil",
+      "name": {
+        "ko": "말뚝텃밭 빈 밭",
+        "en": "Pegpatch empty soil patch"
+      },
+      "kind": "other",
+      "tags": [
+        "soil",
+        "tile",
+        "texture",
+        "cell"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/soil.webp",
+          "bytes": 329596,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/textures/db8-soil.png",
+          "bytes": 326906,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/textures/db8-soil.webp",
+          "bytes": 59528,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": [],
+      "meta": {
+        "softened": true,
+        "note": "Raw grain was harsh; mixed with a blur and flattened contrast."
+      }
+    },
+    {
+      "id": "db8-token-a",
+      "name": {
+        "ko": "말뚝텃밭 주황 꽃",
+        "en": "Pegpatch orange flower"
+      },
+      "kind": "piece",
+      "tags": [
+        "flower",
+        "token",
+        "player-1",
+        "orange",
+        "round"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/token-a.webp",
+          "bytes": 219892,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/db8-token-a.png",
+          "bytes": 287564,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/db8-token-a.webp",
+          "bytes": 47624,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-token-b",
+      "name": {
+        "ko": "말뚝텃밭 청록 별 꽃",
+        "en": "Pegpatch teal star flower"
+      },
+      "kind": "piece",
+      "tags": [
+        "flower",
+        "token",
+        "player-2",
+        "teal",
+        "star"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/token-b.webp",
+          "bytes": 251620,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/pieces/db8-token-b.png",
+          "bytes": 131136,
+          "format": "png",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/pieces/db8-token-b.webp",
+          "bytes": 23302,
+          "format": "webp",
+          "width": 512,
+          "height": 512,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-icon",
+      "name": {
+        "ko": "말뚝텃밭 아이콘",
+        "en": "Pegpatch icon"
+      },
+      "kind": "icon",
+      "tags": [
+        "app",
+        "fence",
+        "flower",
+        "rounded-square"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/icon.webp",
+          "bytes": 111966,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/icons/db8-icon.png",
+          "bytes": 618420,
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/icons/db8-icon.webp",
+          "bytes": 87076,
+          "format": "webp",
+          "width": 1024,
+          "height": 1024,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-mascot-happy",
+      "name": {
+        "ko": "말뚝텃밭 두더지(기쁨)",
+        "en": "Pegpatch mole happy"
+      },
+      "kind": "character",
+      "tags": [
+        "mole",
+        "mascot",
+        "happy",
+        "win"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/mascot-happy.webp",
+          "bytes": 263544,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/characters/db8-mascot-happy.png",
+          "bytes": 524181,
+          "format": "png",
+          "width": 768,
+          "height": 768,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/characters/db8-mascot-happy.webp",
+          "bytes": 106148,
+          "format": "webp",
+          "width": 768,
+          "height": 768,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-mascot-neutral",
+      "name": {
+        "ko": "말뚝텃밭 두더지(기본)",
+        "en": "Pegpatch mole neutral"
+      },
+      "kind": "character",
+      "tags": [
+        "mole",
+        "mascot",
+        "neutral",
+        "idle"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/mascot-neutral.webp",
+          "bytes": 286656,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/characters/db8-mascot-neutral.png",
+          "bytes": 473448,
+          "format": "png",
+          "width": 768,
+          "height": 768,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/characters/db8-mascot-neutral.webp",
+          "bytes": 95486,
+          "format": "webp",
+          "width": 768,
+          "height": 768,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-mascot-oops",
+      "name": {
+        "ko": "말뚝텃밭 두더지(아쉬움)",
+        "en": "Pegpatch mole oops"
+      },
+      "kind": "character",
+      "tags": [
+        "mole",
+        "mascot",
+        "oops",
+        "lose"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/mascot-oops.webp",
+          "bytes": 303370,
+          "format": "webp",
+          "width": 1600,
+          "height": 1600,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/characters/db8-mascot-oops.png",
+          "bytes": 506181,
+          "format": "png",
+          "width": 768,
+          "height": 768,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/characters/db8-mascot-oops.webp",
+          "bytes": 102316,
+          "format": "webp",
+          "width": 768,
+          "height": 768,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-ribbon",
+      "name": {
+        "ko": "말뚝텃밭 결과 리본",
+        "en": "Pegpatch result ribbon"
+      },
+      "kind": "ui",
+      "tags": [
+        "ribbon",
+        "banner",
+        "result"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/ribbon.webp",
+          "bytes": 131690,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/ui/db8-ribbon.png",
+          "bytes": 158128,
+          "format": "png",
+          "width": 1024,
+          "height": 320,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/ui/db8-ribbon.webp",
+          "bytes": 33778,
+          "format": "webp",
+          "width": 1024,
+          "height": 320,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-petals",
+      "name": {
+        "ko": "말뚝텃밭 꽃잎 모음",
+        "en": "Pegpatch petal sheet"
+      },
+      "kind": "effect",
+      "tags": [
+        "petals",
+        "confetti",
+        "sheet"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/petals.webp",
+          "bytes": 225000,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/db8-petals.png",
+          "bytes": 230780,
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/db8-petals.webp",
+          "bytes": 46988,
+          "format": "webp",
+          "width": 1024,
+          "height": 1024,
+          "transparent": true
+        },
+        "meta": {
+          "path": "assets/effects/db8-petals.meta.json",
+          "bytes": 232,
+          "format": "json"
+        }
+      },
+      "used_in": [],
+      "meta": {
+        "cell": 256,
+        "cols": 4,
+        "rows": 4,
+        "count": 6,
+        "layout": "row-major, 3 columns in the top two rows, remaining cells empty",
+        "order": [
+          "peach",
+          "pink",
+          "lime",
+          "sky",
+          "lavender",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "db8-petal-peach",
+      "name": {
+        "ko": "말뚝텃밭 복숭아 꽃잎",
+        "en": "Pegpatch peach petal"
+      },
+      "kind": "effect",
+      "tags": [
+        "petal",
+        "confetti",
+        "peach"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/petals.webp",
+          "bytes": 225000,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/db8-petal-peach.png",
+          "bytes": 43849,
+          "format": "png",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/db8-petal-peach.webp",
+          "bytes": 8974,
+          "format": "webp",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-petal-pink",
+      "name": {
+        "ko": "말뚝텃밭 분홍 꽃잎",
+        "en": "Pegpatch pink petal"
+      },
+      "kind": "effect",
+      "tags": [
+        "petal",
+        "confetti",
+        "pink"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/petals.webp",
+          "bytes": 225000,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/db8-petal-pink.png",
+          "bytes": 36810,
+          "format": "png",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/db8-petal-pink.webp",
+          "bytes": 7732,
+          "format": "webp",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-petal-lime",
+      "name": {
+        "ko": "말뚝텃밭 라임 꽃잎",
+        "en": "Pegpatch lime petal"
+      },
+      "kind": "effect",
+      "tags": [
+        "petal",
+        "confetti",
+        "lime"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/petals.webp",
+          "bytes": 225000,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/db8-petal-lime.png",
+          "bytes": 36034,
+          "format": "png",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/db8-petal-lime.webp",
+          "bytes": 7654,
+          "format": "webp",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-petal-sky",
+      "name": {
+        "ko": "말뚝텃밭 하늘 꽃잎",
+        "en": "Pegpatch sky petal"
+      },
+      "kind": "effect",
+      "tags": [
+        "petal",
+        "confetti",
+        "sky"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/petals.webp",
+          "bytes": 225000,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/db8-petal-sky.png",
+          "bytes": 36381,
+          "format": "png",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/db8-petal-sky.webp",
+          "bytes": 7632,
+          "format": "webp",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-petal-lavender",
+      "name": {
+        "ko": "말뚝텃밭 라벤더 꽃잎",
+        "en": "Pegpatch lavender petal"
+      },
+      "kind": "effect",
+      "tags": [
+        "petal",
+        "confetti",
+        "lavender"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/petals.webp",
+          "bytes": 225000,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/db8-petal-lavender.png",
+          "bytes": 35619,
+          "format": "png",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/db8-petal-lavender.webp",
+          "bytes": 7388,
+          "format": "webp",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-petal-yellow",
+      "name": {
+        "ko": "말뚝텃밭 노랑 꽃잎",
+        "en": "Pegpatch yellow petal"
+      },
+      "kind": "effect",
+      "tags": [
+        "petal",
+        "confetti",
+        "yellow"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/petals.webp",
+          "bytes": 225000,
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/effects/db8-petal-yellow.png",
+          "bytes": 35941,
+          "format": "png",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        },
+        "web": {
+          "path": "assets/effects/db8-petal-yellow.webp",
+          "bytes": 7980,
+          "format": "webp",
+          "width": 256,
+          "height": 256,
+          "transparent": true
+        }
+      },
+      "used_in": []
+    },
+    {
+      "id": "db8-share-card",
+      "name": {
+        "ko": "말뚝텃밭 공유 카드",
+        "en": "Pegpatch share card"
+      },
+      "kind": "ui",
+      "tags": [
+        "share",
+        "og",
+        "preview",
+        "landscape"
+      ],
+      "style": "Bright, soft, cute 3D casual mobile game style, clean, pastel-teal and warm-wood palette, soft studio lighting, high quality, no text, no logos, no watermark.",
+      "tool": "Muse",
+      "toolUrl": "https://muse.ai/thread/20a213be-6b6d-4c9f-8db9-8d57cb2923d1",
+      "prompt": "",
+      "created": "2026-12-07",
+      "games": [
+        "pegpatch"
+      ],
+      "files": {
+        "raw": {
+          "path": "raw/pegpatch/share-card.webp",
+          "bytes": 395990,
+          "format": "webp",
+          "width": 2240,
+          "height": 1120,
+          "transparent": false
+        },
+        "master": {
+          "path": "assets/ui/db8-share-card.png",
+          "bytes": 842794,
+          "format": "png",
+          "width": 1200,
+          "height": 630,
+          "transparent": false
+        },
+        "web": {
+          "path": "assets/ui/db8-share-card.webp",
+          "bytes": 162564,
+          "format": "webp",
+          "width": 1200,
+          "height": 630,
+          "transparent": false
+        }
+      },
+      "used_in": []
     }
   ],
   "notes": {
